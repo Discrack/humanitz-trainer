@@ -1,0 +1,20 @@
+# Build output and downloaded packages (rebuilt from source / vcpkg.json)
+dll/bin/
+dll/obj/
+dll/vcpkg_installed/
+*.exe
+*.dll
+*.lib
+*.exp
+*.obj
+*.pdb
+
+# Icons and images extracted from the game (HumanitZ artwork belongs to its developer)
+*.ico
+*.png
+
+# Research output: game data dumps, logs and per-session caches
+research/__pycache__/
+research/*.txt
+research/*.log
+research/*.json
